@@ -548,5 +548,121 @@ window.SERMONS = [
   ],
   "application": "Keep running back to the Father, again and again.",
   "commentary": ""
+ },
+ {
+  "id": "S2611a",
+  "date": "2026-11-01",
+  "series": "Fruit of the Spirit",
+  "title": "Walking in step with the Spirit",
+  "passage": "Galatians 5",
+  "themes": [
+   "fruit of the Spirit",
+   "surrender"
+  ],
+  "overview": "Brad continued the Fruit of the Spirit run: the fruit is produced by the Spirit living in a believer, not manufactured by effort. A baptism closed the service.",
+  "points": [
+   "The fruit is what the Spirit does in us as we keep submitting to Him; it is not about what we like or the American dream of being whatever we want.",
+   "Paul tells believers to work out their own salvation, and that looks a little different for each person.",
+   "God does not move the way He did decades ago, so we stay in step with Him as He moves."
+  ],
+  "application": "Keep in step with the Spirit instead of chasing your own plan.",
+  "commentary": ""
+ },
+ {
+  "id": "S2611b",
+  "date": "2026-11-15",
+  "series": "Fruit of the Spirit",
+  "title": "Self-control",
+  "passage": "Romans 7, Galatians 5:23 to 25",
+  "themes": [
+   "self-control",
+   "growth"
+  ],
+  "overview": "A service built around a baptism and a birthday, then a message on self-control, the last fruit on the list. Brad asked how Paul could write about struggling in Romans and about running with purpose in Corinthians.",
+  "points": [
+   "Paul was not a hypocrite; the letters answer different struggles at different stages of growth.",
+   "Growth shows in the things that used to throw you and no longer do.",
+   "Self-control is a fruit of the Spirit, not a personality trait."
+  ],
+  "application": "Measure growth by what no longer controls you, and ask the Spirit for the rest.",
+  "commentary": ""
+ },
+ {
+  "id": "S2611c",
+  "date": "2026-11-22",
+  "series": "Teaching series",
+  "title": "Confession as a lifestyle",
+  "passage": "James 5:16, 1 John 1:9, Proverbs",
+  "themes": [
+   "confession",
+   "love for God"
+  ],
+  "overview": "Brad opened with how the songs we sing declare a hunger for God, then pressed the point that confession is not a one-time event. He called James 5 the foundation of everything Calvary does. This was a special in-person service not shown on Facebook.",
+  "points": [
+   "We are commanded to love God above everything, including family and ourselves.",
+   "If we admit our sins, He is faithful to forgive: the \"if\" in 1 John 1:9 describes an ongoing practice.",
+   "Trespasses include false steps and attitudes that lead to sin, not only open sin."
+  ],
+  "application": "Make confession regular and out loud, with other believers.",
+  "commentary": ""
+ },
+ {
+  "id": "S2611d",
+  "date": "2026-11-29",
+  "series": "Proverbs",
+  "title": "Trust in the Lord, not your own understanding",
+  "passage": "Proverbs 3:5 to 8, 1 Corinthians 3:19 to 21",
+  "themes": [
+   "trust",
+   "wisdom"
+  ],
+  "overview": "The first sermon in a short look at Proverbs. Brad described Proverbs as the book that helps you spot people who just want to use you, then taught Proverbs 3:5 to 8.",
+  "points": [
+   "Do not be wise in your own eyes; the Lord knows more than the wise and has seen more than you have.",
+   "God sees your life from a vantage point you do not have, like a view from far above a hunting stand.",
+   "God works everything for good for those who love Him, including the situation you hate right now."
+  ],
+  "application": "Name the situation you are tired of and trust God with it this week.",
+  "commentary": ""
+ },
+ {
+  "id": "S2612a",
+  "date": "2026-12-06",
+  "series": "Advent",
+  "title": "God with us",
+  "passage": "Matthew 1, Luke 2, Isaiah 9:6",
+  "themes": [
+   "Christmas",
+   "Joseph",
+   "prophecy"
+  ],
+  "overview": "An Advent message on Joseph and Mary. Brad read Matthew 1 and Luke 2 and traced the prophecies of Isaiah and Nathan to show the birth fulfilled promises made centuries earlier.",
+  "points": [
+   "The optics were bad for Joseph, and he obeyed anyway after the angel spoke to him.",
+   "Prophecy was given 700 to 800 years ahead; God keeps His timeline.",
+   "Salvation rarely works out the way we think it should, and Jesus did not look the way people expected."
+  ],
+  "application": "Hold your plans loosely; God showing up is not always how you pictured it.",
+  "commentary": ""
+ },
+ {
+  "id": "S2612b",
+  "date": "2026-12-20",
+  "series": "Advent",
+  "title": "God orchestrates our situations",
+  "passage": "Matthew 2, 1 Corinthians 12",
+  "themes": [
+   "Christmas",
+   "giving God the glory",
+   "confession"
+  ],
+  "overview": "A Christmas-week message that began with an old man\u2019s deathbed prayer: let everything we say and do in every place honor You. Brad asked what the season does to our focus and ended with two calls: salvation, and confession for believers.",
+  "points": [
+   "God creates the situations that answer our prayers, and reading Scripture helps us recognize them.",
+   "We rob God of glory when we credit people or ourselves for what He did.",
+   "John 8:47: whoever belongs to God hears His words."
+  ],
+  "application": "Keep focus on Christ, not the festivities or the traditions, and confess anything that blocks hearing Him.",
+  "commentary": ""
  }
 ];

@@ -14,8 +14,8 @@
     { tag: 'Annual Training at Fort Drum, two weddings, and the AFOQT on Aug 31: quant 6, retest after 90 days.', chips: ['AFOQT Aug 31', '2 weddings'] },
     { tag: 'The routine month. The Verizon payoff put it in the red on purpose. Three MBA courses, a 23:39 5K, and the retest route set.', chips: ['Galatians 5 series'] },
     { tag: 'Wedding shoot, headshot studio launch, Camp Smith deployment screening, and a passed sheriff’s deputy agility test. Through Oct 30.', chips: ['Headshot studio', 'Agility test passed'] },
-    { tag: 'AFOQT retest Nov 30 at Fort Drum. Semester closes Nov 10.', chips: ['Retest Nov 30'] },
-    { tag: 'DPT White Coat ceremony Dec 11.', chips: ['White Coat Dec 11'] }
+    { tag: 'Heaviest spending month of the year: one $2,823 charge labeled Tesla Supercharger on Nov 13 (to confirm) drove it. Fruit of the Spirit series closed and Proverbs began. AFOQT retest Nov 30 (result not recorded here).', chips: ['21 gym days', '46 mi cardio', 'AFOQT retest Nov 30'] },
+    { tag: 'Partial month: money through Dec 15, training and sermons through Dec 21. Advent messages on Dec 6 and Dec 20. DPT White Coat ceremony Dec 11.', chips: ['White Coat Dec 11', 'Advent'] }
   ];
   var latest = -1;
   Y.net.forEach(function (v, i) { if (v != null) latest = i; });
@@ -28,7 +28,7 @@
     var c = { spine: i === latest ? 'Latest' : done ? 'Closed' : 'Ahead', hue: i === latest ? 'red' : done ? 'teal' : 'slate',
       date: [mo.toUpperCase(), ('0' + (i + 1)).slice(-2), '2026'], title: NAMES[i], text: n.tag,
       tags: (done ? [money(Y.net[i]) + ' net', Y.gymDays[i] + ' gym days'] : []).concat(n.chips) };
-    if (done) { c.href = Y.files[i]; c.foot = [Y.sermons[i] + ' sermons · ' + Math.round(Y.volume[i] / 1000) + 'k lb', 'Open']; }
+    if (done) { if (Y.files[i]) c.href = Y.files[i]; c.foot = [Y.sermons[i] + ' sermons · ' + Math.round(Y.volume[i] / 1000) + 'k lb', Y.files[i] ? 'Open' : 'Data only']; }
     return c;
   }).reverse();
 
