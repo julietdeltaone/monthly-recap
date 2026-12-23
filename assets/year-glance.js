@@ -26,7 +26,7 @@
   }
   var hero = '<section class="yg-hero"><div class="eyebrow">2026 \u00b7 as of ' + esc(X.asOf) + '</div><h1>' + esc(X.title) + '</h1><p>' + esc(X.lede) + '</p>' +
     '<div class="yg-meters">' +
-    '<div class="yg-card" style="' + hue('red') + '"><div class="yg-ring" style="--p:' + yearPct + '"><span>' + yearPct + '%</span></div><h3>The year</h3><div class="yg-big">Day ' + dayOfYear + '</div><div class="yg-sub">of 365, ' + (365 - dayOfYear) + ' left</div></div>' +
+    '<div class="yg-card" style="' + hue('teal') + '"><div class="yg-ring" style="--p:' + yearPct + '"><span>' + yearPct + '%</span></div><h3>The year</h3><div class="yg-big">Day ' + dayOfYear + '</div><div class="yg-sub">of 365, ' + (365 - dayOfYear) + ' left</div></div>' +
     '<div class="yg-card" style="' + hue('teal') + '"><h3>Saved, net</h3><div class="yg-big">' + money(saved) + '</div><div class="yg-sub">goal ' + money(goal) + ' \u00b7 ' + Math.round(saved / goal * 100) + '% \u00b7 through Dec 15</div><div class="yg-bar"><i style="width:' + Math.min(100, saved / goal * 100) + '%"></i></div></div>' +
     '<div class="yg-card" style="' + hue('violet') + '"><h3>Gym days</h3><div class="yg-big">' + gymTotal + '</div><div class="yg-sub">across ' + Y.gymDays.filter(function (v) { return v != null; }).length + ' months</div><div class="yg-bar"><i style="width:' + Math.min(100, gymTotal / 312 * 100) + '%"></i></div></div>' +
     '<div class="yg-card" style="' + hue('magenta') + '"><h3>Sundays with notes</h3><div class="yg-big">' + S.length + '</div><div class="yg-sub">of 52</div><div class="yg-dots">' + dots + '</div></div>' +
@@ -42,7 +42,7 @@
       '<small>' + (Y.gymDays[i] || 0) + ' gym \u00b7 ' + (Y.sermons[i] || 0) + ' notes' + (part ? '<br>partial month' : '') + '</small>';
     return Y.files[i] ? '<a class="yg-m" href="' + Y.files[i] + '">' + inner + '</a>' : '<div class="yg-m' + (part ? ' part' : '') + '">' + inner + '</div>';
   }).join('');
-  var months = '<section class="yg-sec"><h2>Month by month</h2><p class="lead">Net saved each month, with training days and sermon notes. Dashed means the month is not finished. Nov and Dec have data but no full recap page yet.</p><div class="yg-months">' + strip + '</div></section>';
+  var months = '<section class="yg-sec"><h2>Month by month</h2><p class="lead">Net saved each month, with training days and sermon notes. Dashed means the month is not finished.</p><div class="yg-months">' + strip + '</div></section>';
 
   /* ---------- chapters ---------- */
   var chap = '<section class="yg-sec"><h2>The story</h2><p class="lead">Four chapters, one per quarter.</p><div class="yg-chap">' + X.chapters.map(function (c) {
@@ -83,7 +83,7 @@
       return '<span class="s ' + cls + (i === lastMonth ? ' p' : '') + '" title="' + MON[i] + (tips[i] ? ': ' + esc(tips[i]) : '') + '"></span>';
     }).join('') + '</div>';
   }).join('');
-  var goalSec = '<section class="yg-sec"><h2>Goals, scored</h2><p class="lead">' + esc(G.verdict) + ' Goal cards are scored through ' + esc(G.through) + '.</p><div class="yg-goals">' + goals + '</div><div class="yg-habits">' + head + habits + '</div></section>';
+  var goalSec = '<section class="yg-sec" id="goals"><h2>Goals, scored</h2><p class="lead">' + esc(G.verdict) + ' Goal cards are scored through ' + esc(G.through) + '.</p><div class="yg-goals">' + goals + '</div><div class="yg-habits">' + head + habits + '</div></section>';
 
   /* ---------- words ---------- */
   var words = '<section class="yg-sec"><h2>In JD\u2019s words</h2><p class="lead">Answers given during the year review.</p><div class="yg-words">' + ST.words.map(function (w) { return '<div class="yg-w"><b>' + esc(w[0]) + '</b><p>' + esc(w[1]) + '</p></div>'; }).join('') + '</div></section>';
@@ -94,7 +94,7 @@
   var mx = Math.max.apply(null, order.map(function (k) { return ser[k]; }));
   var recent = S.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).slice(0, 6).map(function (s) {
     var d = new Date(s.date + 'T12:00:00');
-    return '<a href="cbc-sermons.html"><time>' + MON[d.getMonth()] + ' ' + d.getDate() + '</time><div><b>' + esc(s.title) + '</b><span>' + esc(s.passage) + ' \u00b7 ' + esc(s.application) + '</span></div></a>';
+    return '<a href="' + Y.files[d.getMonth()] + '#spiritual"><time>' + MON[d.getMonth()] + ' ' + d.getDate() + '</time><div><b>' + esc(s.title) + '</b><span>' + esc(s.passage) + ' \u00b7 ' + esc(s.application) + '</span></div></a>';
   }).join('');
   var faith = '<section class="yg-sec"><h2>Faith</h2><p class="lead">Notes through the Dec 20 service. Brad moved from Acts through a run on trust and conviction, then Fruit of the Spirit, Proverbs, and Advent.</p><div class="yg-faith"><div class="yg-card" style="' + hue('magenta') + '"><h3>Series</h3><div class="yg-series">' +
     order.map(function (k) { return '<div><span>' + esc(k) + '</span><span>' + ser[k] + '</span><div class="t"><i style="width:' + ser[k] / mx * 100 + '%"></i></div></div>'; }).join('') + '</div></div><div class="yg-card" style="' + hue('magenta') + '"><h3>Latest messages</h3><div class="yg-recent">' + recent + '</div></div></div></section>';
