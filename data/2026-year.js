@@ -6,7 +6,7 @@
    December is partial: money through Dec 15, gym and sermons through Dec 21. Hub gym days and volume for Oct (21 days, 110,715 lb) differ from the FitNotes figure kept above (17, 102,845). Add one value per array when a month closes. null = not recorded. */
 window.YEAR = {
   months:   ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-  files:    ['2026-01.html', '2026-02.html', '2026-03.html', '2026-04.html', '2026-05.html', '2026-06.html', '2026-07.html', '2026-08.html', '2026-09.html', '2026-10.html', null, null],
+  files:    ['2026-01.html', '2026-02.html', '2026-03.html', '2026-04.html', '2026-05.html', '2026-06.html', '2026-07.html', '2026-08.html', '2026-09.html', '2026-10.html', '2026-11.html', '2026-12.html'],
   net:      [465.41, 640.76, 1413.45, 4194.44, 1488.27, 2422.24, 246.63, 4065.06, -588.90, 3383.35, -1291.96, 747.40],
   income:   [3513.28, 2895.62, 3464.37, 5932.72, 4402.13, 4307.96, 2687.58, 7181.71, 2641.19, 5923.87, 3514.37, 1752.29],
   expenses: [3047.87, 2254.86, 2050.92, 1738.28, 2913.86, 1885.72, 2440.95, 3116.65, 3230.09, 2540.52, 4806.33, 1004.89],

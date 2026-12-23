@@ -10,7 +10,7 @@ window.RECAP = {
       "2026-09.html",
       "Sep"
     ],
-    "next": null
+    "next": ["2026-11.html", "Nov"]
   },
   "entities": {
     "Potsdam": "place",

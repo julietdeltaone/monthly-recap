@@ -495,12 +495,12 @@ if(typeof module!=='undefined'&&module.exports)module.exports=root.MonthlyMetric
      The bar sticks to the top while scrolling, so Home and Jump are always one tap away. */
   var here = (location.pathname.split('/').pop() || 'index.html');
   var Yr = window.YEAR, MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  var pages = [['index.html', 'Year overview'], ['index.html#goals', '2026 goals'], ['cbc-sermons.html', 'Sermon notes']];
+  var pages = [['year-glance.html', 'Year overview'], ['year-glance.html#goals', '2026 goals']];
   var monthsMenu = Yr ? Yr.files.map(function (f, i) { return f ? '<a href="' + f + '"' + (f === here ? ' aria-current="page"' : '') + '><b>' + Yr.months[i] + '</b><span>' + MN[i] + '</span></a>' : '<span class="off"><b>' + Yr.months[i] + '</b><span>Ahead</span></span>'; }).join('') : '';
   var menu = '<details class="jump"><summary>Jump to<i></i></summary><div class="glass menu"><div class="mgrid">' + monthsMenu + '</div><div class="mlinks">' +
     pages.map(function (p) { return '<a href="' + p[0] + '">' + p[1] + '</a>'; }).join('') + '<button type="button" class="mtheme" data-theme-btn>Switch to light</button></div></div></details>';
   var isHome = here === 'index.html' || here === '';
-  var home = '<a class="home" href="index.html#story"' + (isHome ? ' aria-current="page"' : '') + '><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5V14H10V10H6v4H2z"/></svg>Year overview</a>';
+  var home = '<a class="home" href="index.html"' + (isHome ? ' aria-current="page"' : '') + '><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 7.5 8 2.5l6 5V14H10V10H6v4H2z"/></svg>All months</a>';
   var nav = '<div class="navr">' +
     (m.prev ? '<a class="step" href="' + esc(m.prev[0]) + '" aria-label="Previous month: ' + esc(m.prev[1]) + '">&#8249; ' + esc(m.prev[1]) + '</a>' : '') +
     menu +
